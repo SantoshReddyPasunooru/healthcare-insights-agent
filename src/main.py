@@ -6,6 +6,9 @@ from components.analysis_form import show_analysis_form
 from components.footer import show_footer
 from config.app_config import APP_NAME, APP_TAGLINE, APP_DESCRIPTION, APP_ICON
 from services.ai_service import get_chat_response
+# my name is yagnesh (anger management lo zu)
+
+
 
 # Must be the first Streamlit command
 st.set_page_config(
